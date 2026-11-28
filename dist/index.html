@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b33">
+  <meta name="description" content="리스트부터 이진 탐색까지, 직접 파이썬 코드를 작성하고 실행하며 배우는 실습실">
+  <title>파이썬 실습실 — 직접 짜면서 배우기</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#lesson-title">학습 내용으로 건너뛰기</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="학습 목차">
+      <div class="brand"><span class="brand-mark">{ }</span><div><strong>파이썬 실습실</strong><small>코드를 직접 짜면서 배우기</small></div></div>
+      <div class="sidebar-label">MY LEARNING PATH</div>
+      <div class="progress-card"><div class="progress-top"><span>나의 학습 진도</span><strong id="progress-count">0 / 12</strong></div><div class="progress-track"><div id="progress-fill"></div></div><p>통과한 실습은 자동으로 저장됩니다.</p></div>
+      <nav id="lesson-nav" aria-label="실습 목록"></nav>
+      <div class="source-box"><span class="source-icon">▤</span><div><strong>원본 강의 자료</strong><a href="./materials/complex-types.pdf" target="_blank" rel="noopener">복합자료형 PDF</a><a href="./materials/data-structures.pdf" target="_blank" rel="noopener">자료구조 PDF</a></div></div>
+    </aside>
+
+    <main class="main" id="main-content">
+      <header class="topbar"><div class="topbar-kicker">LEARN BY DOING <span class="topbar-divider">/</span> PYTHON</div><div class="topbar-right"><span class="live-dot"></span> 브라우저에서 바로 실행</div></header>
+      <div class="workspace">
+        <section class="lesson-column" aria-labelledby="lesson-title">
+          <div class="eyebrow"><span id="lesson-number">01 / 12</span><span class="eyebrow-line"></span><span id="lesson-group">복합자료형</span></div>
+          <h1 id="lesson-title"></h1>
+          <div class="lesson-meta"><span id="lesson-topic"></span><span class="meta-separator"></span><span id="lesson-time"></span><span class="meta-separator"></span><span id="lesson-pages"></span></div>
+          <div class="concept-card"><div class="card-label"><span class="label-symbol">✦</span> 핵심 개념</div><p id="lesson-concept"></p><ul id="concept-details"></ul><pre id="concept-example" class="concept-example"></pre></div>
+          <section class="task-section" aria-labelledby="task-heading"><div class="section-heading"><span class="section-index">01</span><h2 id="task-heading">이번 실습</h2></div><p id="lesson-task"></p><div class="example-line"><span>예시</span><code id="lesson-example"></code></div></section>
+          <section class="editor-section" aria-labelledby="editor-heading"><div class="section-heading"><span class="section-index">02</span><h2 id="editor-heading">직접 코드 작성하기</h2></div><div class="editor-wrap"><div class="editor-toolbar"><div class="file-tab"><span class="python-badge">Py</span> solution.py</div><div class="editor-tools"><span id="save-status" aria-live="polite">자동 저장됨</span><button id="reset-button" type="button" class="text-button">초기화</button></div></div><div class="code-area"><div id="line-numbers" class="line-numbers" aria-hidden="true"></div><textarea id="code-editor" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="파이썬 코드 입력"></textarea></div><div class="editor-footer"><span>Tab 키로 들여쓰기 · Ctrl+Enter로 실행</span><button id="run-button" type="button" class="run-button"><span class="play-icon">▶</span> 코드 실행</button></div></div></section>
+          <div class="lesson-footer"><button id="prev-button" type="button" class="nav-button">이전 실습</button><span id="footer-position"></span><button id="next-button" type="button" class="nav-button primary">다음 실습</button></div>
+        </section>
+
+        <aside class="results-column" aria-label="실행 결과와 도움말"><section class="result-panel"><div class="panel-header"><div><span class="panel-overline">YOUR OUTPUT</span><h2>실행 결과</h2></div><span id="run-status" class="status-pill">대기 중</span></div><div id="output" class="output-area" aria-live="polite"><span class="output-placeholder">코드를 작성한 다음 <strong>코드 실행</strong>을 눌러 보세요.<br>출력과 테스트 결과가 여기에 표시됩니다.</span></div><div class="test-header"><span>자동 확인</span><span id="test-summary">0 / 3</span></div><div id="test-results" class="test-list"></div></section>
+          <section class="hint-panel"><div class="hint-heading"><span class="bulb">◉</span><h2>막혔나요?</h2></div><p>힌트를 하나씩 열어 보고, 다시 직접 코드를 완성해 보세요.</p><button id="hint-button" type="button" class="hint-button">힌트 보기 <span id="hint-count">0 / 2</span></button><ol id="hint-list"></ol></section>
+          <details id="solution-details" class="solution-panel"><summary>풀이·정답 보기 <span>필요할 때 펼치기</span></summary><div class="solution-content"><p>먼저 직접 풀어 본 뒤 아래 코드와 풀이 과정을 비교해 보세요.</p><pre><code id="solution-code"></code></pre><h3>왜 이렇게 풀까요?</h3><ol id="solution-walkthrough"></ol></div></details>
+          <div class="privacy-note">⌁ 코드는 이 브라우저에서 실행되고, 작성 중인 코드는 내 브라우저에만 저장됩니다.</div>
+        </aside>
+      </div>
+    </main>
+  </div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
